@@ -1,0 +1,295 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: 'Nunito';
+  src: url('/fonts/Nunito-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Nunito';
+  src: url('/fonts/Nunito-SemiBold.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Nunito';
+  src: url('/fonts/Nunito-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Nunito';
+  src: url('/fonts/Nunito-ExtraBold.ttf') format('truetype');
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Press Start 2P';
+  src: url('/fonts/PressStart2P-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'JetBrains Mono';
+  src: url('/fonts/JetBrainsMono-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'JetBrains Mono';
+  src: url('/fonts/JetBrainsMono-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    min-height: 100%;
+    overflow-x: hidden;
+  }
+
+  body {
+    font-family: 'Nunito', system-ui, -apple-system, sans-serif;
+    background-color: #121d33;
+    color: #f5ecda;
+  }
+
+  *:focus-visible {
+    outline: 3px solid #fbcb48;
+    outline-offset: 2px;
+  }
+}
+
+/* Approved reference golden display title */
+.title-gold-pixel {
+  font-family: 'Press Start 2P', monospace;
+  background: linear-gradient(180deg, #fff1a8 0%, #fbcb48 48%, #e09619 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 4px 0 #5b3709) drop-shadow(0 8px 18px rgba(10, 16, 30, 0.72));
+  letter-spacing: 0.02em;
+}
+
+/* Warm fantasy parchment card with notched corners */
+.parchment-panel {
+  background: linear-gradient(180deg, #f6eedb 0%, #f1e5cb 55%, #e8d7b6 100%);
+  color: #24221f;
+  border: 2px solid #967747;
+  box-shadow:
+    inset 0 2px 0 rgba(255, 252, 240, 0.8),
+    inset 0 -3px 0 rgba(164, 132, 82, 0.35),
+    0 12px 32px rgba(8, 13, 25, 0.55);
+  border-radius: 18px;
+  position: relative;
+}
+
+.parchment-panel::before {
+  content: '';
+  position: absolute;
+  inset: 5px;
+  border: 1px solid rgba(150, 119, 71, 0.28);
+  border-radius: 13px;
+  pointer-events: none;
+}
+
+/* Dark HUD pill matching approved reference */
+.hud-pill {
+  background: rgba(23, 33, 52, 0.92);
+  border: 1.5px solid rgba(241, 229, 203, 0.22);
+  box-shadow: 0 4px 14px rgba(7, 11, 22, 0.45);
+}
+
+/* Tactile 3D game buttons */
+.game-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 46px;
+  font-weight: 800;
+  border-radius: 14px;
+  transition: transform 110ms ease, filter 110ms ease, box-shadow 110ms ease;
+  cursor: pointer;
+  user-select: none;
+}
+
+.game-btn:disabled {
+  opacity: 0.52;
+  cursor: not-allowed;
+  transform: none !important;
+}
+
+.game-btn:not(:disabled):hover {
+  filter: brightness(1.05);
+}
+
+.game-btn:not(:disabled):active {
+  transform: translateY(2px);
+}
+
+.game-btn-gold {
+  background: linear-gradient(180deg, #ffe07d 0%, #fbcb48 48%, #eba923 100%);
+  color: #2c1e06;
+  border: 2px solid #b67d22;
+  box-shadow: 0 4px 0 #8a5b14, 0 6px 16px rgba(10, 16, 30, 0.35);
+}
+
+.game-btn-gold:not(:disabled):active {
+  box-shadow: 0 2px 0 #8a5b14;
+}
+
+.game-btn-green {
+  background: linear-gradient(180deg, #8ee577 0%, #70d357 52%, #52b73b 100%);
+  color: #102b13;
+  border: 2px solid #2b733f;
+  box-shadow: 0 4px 0 #1f582f, 0 6px 16px rgba(10, 16, 30, 0.32);
+}
+
+.game-btn-green:not(:disabled):active {
+  box-shadow: 0 2px 0 #1f582f;
+}
+
+.game-btn-dark {
+  background: linear-gradient(180deg, #2b3852 0%, #1d273b 100%);
+  color: #f5ecda;
+  border: 2px solid #3c4d6f;
+  box-shadow: 0 4px 0 #101726, 0 6px 14px rgba(10, 16, 30, 0.3);
+}
+
+.game-btn-dark:not(:disabled):active {
+  box-shadow: 0 2px 0 #101726;
+}
+
+.game-btn-parchment {
+  background: linear-gradient(180deg, #fbf5e7 0%, #eedec0 100%);
+  color: #2a241d;
+  border: 2px solid #b59461;
+  box-shadow: 0 3px 0 #8f7042;
+}
+
+.game-btn-parchment:not(:disabled):active {
+  box-shadow: 0 1px 0 #8f7042;
+}
+
+.game-btn-danger {
+  background: linear-gradient(180deg, #e88378 0%, #d9695d 100%);
+  color: #ffffff;
+  border: 2px solid #a24136;
+  box-shadow: 0 4px 0 #7b2d24;
+}
+
+.game-btn-danger:not(:disabled):active {
+  box-shadow: 0 2px 0 #7b2d24;
+}
+
+@keyframes gentle-bob {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes coin-pop {
+  0% {
+    opacity: 0;
+    transform: translateY(8px) scale(0.75);
+  }
+  35% {
+    opacity: 1;
+    transform: translateY(-10px) scale(1.12);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-24px) scale(0.9);
+  }
+}
+
+@keyframes lantern-glow {
+  0%,
+  100% {
+    opacity: 0.75;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.06);
+  }
+}
+
+.animate-bob {
+  animation: gentle-bob 3.2s ease-in-out infinite;
+}
+
+.animate-coin-pop {
+  animation: coin-pop 480ms ease-out forwards;
+}
+
+.animate-lantern {
+  animation: lantern-glow 3.6s ease-in-out infinite;
+}
+
+/* Respect both OS prefers-reduced-motion and in-app setting */
+@media (prefers-reduced-motion: reduce) {
+  .animate-bob,
+  .animate-coin-pop,
+  .animate-lantern,
+  .animate-pulse,
+  .animate-spin {
+    animation: none !important;
+  }
+}
+
+.reduced-motion .animate-bob,
+.reduced-motion .animate-coin-pop,
+.reduced-motion .animate-lantern,
+.reduced-motion .animate-pulse {
+  animation: none !important;
+}
+
+/* CodeMirror custom height & scrollbars */
+.cm-editor {
+  height: 100%;
+  font-family: 'JetBrains Mono', ui-monospace, monospace !important;
+  font-size: 14px;
+  line-height: 1.55;
+  border-radius: 12px;
+}
+
+.cm-editor.cm-focused {
+  outline: 2px solid #fbcb48;
+  outline-offset: 0;
+}
+
+.cm-scroller {
+  overflow: auto !important;
+}
+
+/* Guarantee Phaser canvas never pushes mobile CSS grid wider than viewport */
+.phaser-stage canvas {
+  width: 100% !important;
+  height: 100% !important;
+  max-width: 100% !important;
+  display: block;
+}

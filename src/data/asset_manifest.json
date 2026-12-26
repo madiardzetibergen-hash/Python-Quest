@@ -1,0 +1,160 @@
+{
+  "backgrounds": {
+    "welcome": {
+      "file": "01_welcome_background.png",
+      "width": 1672,
+      "height": 941
+    },
+    "map": {
+      "file": "02_world_map.png",
+      "width": 1672,
+      "height": 941
+    }
+  },
+  "atlases": {
+    "locations": {
+      "file": "03_locations_atlas.png",
+      "frameWidth": 512,
+      "frameHeight": 512,
+      "columns": 3,
+      "rows": 2,
+      "frames": {
+        "camp": {
+          "index": 0,
+          "x": 0,
+          "y": 0,
+          "width": 512,
+          "height": 512
+        },
+        "gate": {
+          "index": 1,
+          "x": 512,
+          "y": 0,
+          "width": 512,
+          "height": 512
+        },
+        "merchant": {
+          "index": 2,
+          "x": 1024,
+          "y": 0,
+          "width": 512,
+          "height": 512
+        },
+        "portals": {
+          "index": 3,
+          "x": 0,
+          "y": 512,
+          "width": 512,
+          "height": 512
+        },
+        "dragon": {
+          "index": 4,
+          "x": 512,
+          "y": 512,
+          "width": 512,
+          "height": 512
+        },
+        "victory": {
+          "index": 5,
+          "x": 1024,
+          "y": 512,
+          "width": 512,
+          "height": 512
+        }
+      }
+    },
+    "sprites": {
+      "file": "04_characters_and_items.png",
+      "frameWidth": 362,
+      "frameHeight": 362,
+      "columns": 4,
+      "rows": 3,
+      "frames": {
+        "hero-boy": {
+          "index": 0,
+          "x": 0,
+          "y": 0,
+          "width": 362,
+          "height": 362
+        },
+        "hero-girl": {
+          "index": 1,
+          "x": 362,
+          "y": 0,
+          "width": 362,
+          "height": 362
+        },
+        "wizard": {
+          "index": 2,
+          "x": 724,
+          "y": 0,
+          "width": 362,
+          "height": 362
+        },
+        "merchant": {
+          "index": 3,
+          "x": 1086,
+          "y": 0,
+          "width": 362,
+          "height": 362
+        },
+        "dragon": {
+          "index": 4,
+          "x": 0,
+          "y": 362,
+          "width": 362,
+          "height": 362
+        },
+        "crystal": {
+          "index": 5,
+          "x": 362,
+          "y": 362,
+          "width": 362,
+          "height": 362
+        },
+        "coin": {
+          "index": 6,
+          "x": 724,
+          "y": 362,
+          "width": 362,
+          "height": 362
+        },
+        "chest": {
+          "index": 7,
+          "x": 1086,
+          "y": 362,
+          "width": 362,
+          "height": 362
+        },
+        "book": {
+          "index": 8,
+          "x": 0,
+          "y": 724,
+          "width": 362,
+          "height": 362
+        },
+        "trophy": {
+          "index": 9,
+          "x": 362,
+          "y": 724,
+          "width": 362,
+          "height": 362
+        },
+        "portal": {
+          "index": 10,
+          "x": 724,
+          "y": 724,
+          "width": 362,
+          "height": 362
+        },
+        "lantern": {
+          "index": 11,
+          "x": 1086,
+          "y": 724,
+          "width": 362,
+          "height": 362
+        }
+      }
+    }
+  }
+}
